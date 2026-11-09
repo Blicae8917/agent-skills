@@ -7,12 +7,12 @@ Thank you for contributing to the 8917 open skill arsenal.
 ### Prerequisites
 
 - Familiarity with OpenClaw or similar agent frameworks
-- Understanding of the DCE methodology in [8917-organization-mastery](https://github.com/Blicae8917/8917-organization-mastery)
+- Understanding of the DCE methodology in [8917-organization-mastery](https://github.com/Blicae/8917-organization-mastery)
 
 ### Development Setup
 
 ```bash
-git clone git@github.com:Blicae8917/8917-skills.git
+git clone git@github.com:Blicae/8917-skills.git
 cd 8917-skills
 ```
 

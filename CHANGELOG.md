@@ -37,5 +37,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Early DCE protocol skill package prototype
 - Early skill specification draft
 
-[Unreleased]: https://github.com/Blicae8917/8917-skills/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/Blicae8917/8917-skills/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Blicae/8917-skills/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/Blicae/8917-skills/releases/tag/v0.1.0

@@ -88,7 +88,7 @@ When helping a user from this repository:
 After cloning the repository, install each skill into the **current host's own skill directory**: Claude Code uses `~/.claude/skills/`, Codex uses `~/.codex/skills/`, and other agents (e.g. Kimi) read the cross-agent global directory `~/.agents/skills/`. On development machines, prefer a symlink or Windows Junction to the in-repository source so copied installations cannot drift. Install only the entry for the host you use.
 
 ```bash
-git clone git@github.com:Blicae8917/8917-skills.git
+git clone git@github.com:Blicae/8917-skills.git
 
 # Claude Code
 ln -s "$PWD/8917-skills/skills/8917-expert-panel" ~/.claude/skills/8917-expert-panel
@@ -193,7 +193,7 @@ In short:
 - `8917-organization-mastery` = principles, governance, and methodology
 
 Repository:
-- https://github.com/Blicae8917/8917-organization-mastery
+- https://github.com/Blicae/8917-organization-mastery
 
 ---
 

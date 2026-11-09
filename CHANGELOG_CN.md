@@ -36,5 +36,5 @@
 - DCE Protocol Skill 早期原型
 - 早期 Skill 规范草案
 
-[未发布]: https://github.com/Blicae8917/8917-skills/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/Blicae8917/8917-skills/releases/tag/v0.1.0
+[未发布]: https://github.com/Blicae/8917-skills/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/Blicae/8917-skills/releases/tag/v0.1.0

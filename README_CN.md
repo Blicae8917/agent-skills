@@ -91,7 +91,7 @@
 clone 仓库后，把需要的 skill 安装到**当前宿主自己的 skill 目录**：Claude Code 使用 `~/.claude/skills/`，Codex 使用 `~/.codex/skills/`，Kimi 等其他 Agent 读跨 Agent 通用目录 `~/.agents/skills/`。开发机推荐用符号链接或 Junction 指向仓内源码，避免复制副本漂移；只使用单一宿主时只需安装对应入口。
 
 ```bash
-git clone git@github.com:Blicae8917/8917-skills.git
+git clone git@github.com:Blicae/8917-skills.git
 
 # Claude Code
 ln -s "$PWD/8917-skills/skills/8917-expert-panel" ~/.claude/skills/8917-expert-panel
@@ -199,7 +199,7 @@ skills/8917-session-restore/
 - `8917-organization-mastery` = 原则、治理与方法论
 
 仓库地址：
-- https://github.com/Blicae8917/8917-organization-mastery
+- https://github.com/Blicae/8917-organization-mastery
 
 ---
 
